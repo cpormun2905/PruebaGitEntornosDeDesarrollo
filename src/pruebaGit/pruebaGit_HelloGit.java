@@ -3,7 +3,7 @@ package pruebaGit;
 public class pruebaGit_HelloGit {
 
 	public static void main(String[] args) {
-		System.out.println("Cristian Porras"); 
+		System.out.println("Cristian Porras Munte"); 
 
 	}
 
